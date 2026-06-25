@@ -1,0 +1,47 @@
+<svg width="800" height="180" viewBox="0 0 800 180" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="dcf-valuation-model project header">
+  <title>dcf-valuation-model</title>
+  <rect width="800" height="180" rx="12" fill="#0f172a"/>
+  <rect x="0" y="0" width="5" height="180" rx="2" fill="#2563EB"/>
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#ffffff" stroke-width="0.15" opacity="0.08"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="180" rx="12" fill="url(#grid)"/>
+
+  <text x="38" y="68" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="38" font-weight="700" fill="#f8fafc">dcf-valuation-model</text>
+  <text x="40" y="100" font-family="-apple-system,Segoe UI,sans-serif" font-size="15" fill="#94a3b8">discounted cash flow engine with sensitivity tables and scenario analysis</text>
+
+  <rect x="40" y="120" width="60" height="26" rx="13" fill="#2563EB" opacity="0.2"/>
+  <rect x="40" y="120" width="60" height="26" rx="13" fill="none" stroke="#2563EB" stroke-width="1"/>
+  <text x="70" y="138" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#60a5fa">DCF</text>
+
+  <rect x="110" y="120" width="68" height="26" rx="13" fill="#2563EB" opacity="0.12"/>
+  <rect x="110" y="120" width="68" height="26" rx="13" fill="none" stroke="#2563EB" stroke-width="1"/>
+  <text x="144" y="138" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#60a5fa">WACC</text>
+
+  <rect x="188" y="120" width="130" height="26" rx="13" fill="#2dd4a7" opacity="0.12"/>
+  <rect x="188" y="120" width="130" height="26" rx="13" fill="none" stroke="#2dd4a7" stroke-width="1"/>
+  <text x="253" y="138" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#2dd4a7">sensitivity table</text>
+
+  <rect x="328" y="120" width="136" height="26" rx="13" fill="#f0c674" opacity="0.12"/>
+  <rect x="328" y="120" width="136" height="26" rx="13" fill="none" stroke="#f0c674" stroke-width="1"/>
+  <text x="396" y="138" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#f0c674">bull/base/bear</text>
+
+  <!-- right: valuation output preview -->
+  <g transform="translate(580, 28)">
+    <rect x="0" y="0" width="185" height="28" rx="5" fill="#1e293b" stroke="#334155" stroke-width="1"/>
+    <text x="8" y="19" font-family="ui-monospace,monospace" font-size="11" fill="#64748b">Bear</text>
+    <text x="177" y="19" text-anchor="end" font-family="ui-monospace,monospace" font-size="11" fill="#f87171">-65.9%</text>
+
+    <rect x="0" y="36" width="185" height="28" rx="5" fill="#1e293b" stroke="#2563EB" stroke-width="1.5"/>
+    <text x="8" y="55" font-family="ui-monospace,monospace" font-size="11" fill="#94a3b8">Base</text>
+    <text x="177" y="55" text-anchor="end" font-family="ui-monospace,monospace" font-size="11" fill="#94a3b8">-15.8%</text>
+
+    <rect x="0" y="72" width="185" height="28" rx="5" fill="#1e293b" stroke="#334155" stroke-width="1"/>
+    <text x="8" y="91" font-family="ui-monospace,monospace" font-size="11" fill="#64748b">Bull</text>
+    <text x="177" y="91" text-anchor="end" font-family="ui-monospace,monospace" font-size="11" fill="#4ade80">+61.7%</text>
+
+    <text x="92" y="130" text-anchor="middle" font-family="ui-monospace,monospace" font-size="10" fill="#475569">upside vs $42.50</text>
+  </g>
+</svg>
